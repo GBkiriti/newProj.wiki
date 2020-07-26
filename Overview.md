@@ -1,10 +1,10 @@
 ## Looking for a donor
 
 1. Home
-2. OTP verification
+2. OTP verification (SMS/Email)
 3. Submit application
 4. Look for donors in DB
-5. Notify all matching donors
+5. Notify all matching donors (SMS/Email)
 
 ## Updating donor database
 
